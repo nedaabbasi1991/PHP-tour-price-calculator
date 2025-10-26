@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رزرو هتل</title>
+</head>
+<body>
+    <h1>فرم رزرو هتل</h1>
+    <form action="process.php" method="post">
+        <label for="name">نام:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">ایمیل:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="checkin">تاریخ ورود:</label>
+        <input type="date" id="checkin" name="checkin" required><br><br>
+
+        <label for="checkout">تاریخ خروج:</label>
+        <input type="date" id="checkout" name="checkout" required><br><br>
+
+        <label for="guests">تعداد مهمان‌ها:</label>
+        <input type="number" id="guests" name="guests" min="1" required><br><br>
+
+        <label for="room_type">نوع اتاق:</label>
+        <select id="room_type" name="room_type">
+            <option value="single">یک نفره</option>
+            <option value="double">دو نفره</option>
+            <option value="suite">سوئیت</option>
+        </select><br><br>
+
+        <p>امکانات اضافی:</p>
+        <label>
+            <input type="checkbox" name="extras[]" value="wifi">وای فای
+        </label>
+        <label>
+            <input type="checkbox" name="extras[]" value="breakfast"> صبحانه
+        </label>
+        <label>
+            <input type="checkbox" name="extras[]" value="parking"> پارکینگ
+        </label><br><br>
+
+        <p> روش پرداخت:</p>
+        <label>
+            <input type="radio" name="payment" value="credit_card"> کارت اعتباری
+        </label><br>
+        <label>
+            <input type="radio" name="payment" value="cash">  نقدی
+        </label><br>
+        <label>
+            <input type="radio" name="payment" value="online">  پرداخت انلاین
+        </label><br><br>
+
+
+        <button type="submit">رزرو</button>
+    </form>
+</body>
+</html>
