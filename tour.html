@@ -14,17 +14,27 @@
         <label for="email">ایمیل:</label>
         <input type="email" id="email" name="email" required><br><br>
 
+        <label for="country">کشور:</label>
+        <input type="text" id="country" name="country" required><br><br>
+
+
         <label for="checkin">تاریخ ورود:</label>
         <input type="date" id="checkin" name="checkin" required><br><br>
 
         <label for="checkout">تاریخ خروج:</label>
         <input type="date" id="checkout" name="checkout" required><br><br>
 
-        <label for="guests">تعداد مهمان‌ها:</label>
-        <input type="number" id="guests" name="guests" min="1" required><br><br>
+        <label for="num_children">تعداد بچه ها:</label>
+        <input type="number" id="num_children" name="num_children" min="1" required><br><br>
 
-        <label for="room_type">نوع اتاق:</label>
-        <select id="room_type" name="room_type">
+        <label for="num_adults">تعداد  بزرگسال:</label>
+        <input type="number" id="num_adults" name="num_adults" min="1" required><br><br>
+
+        <label for="num_nights">تعداد  شب:</label>
+        <input type="number" id="num_nights" name="num_nights" min="1" required><br><br>
+
+        <label for="accommodation">نوع اتاق:</label>
+        <select id="accommodation" name="accommodation">
             <option value="single">یک نفره</option>
             <option value="double">دو نفره</option>
             <option value="suite">سوئیت</option>
@@ -32,13 +42,13 @@
 
         <p>امکانات اضافی:</p>
         <label>
-            <input type="checkbox" name="extras[]" value="wifi">وای فای
+            <input type="checkbox" name="options[]" value="wifi">transfer 
         </label>
         <label>
-            <input type="checkbox" name="extras[]" value="breakfast"> صبحانه
+            <input type="checkbox" name="options[]" value="breakfast"> insurance
         </label>
         <label>
-            <input type="checkbox" name="extras[]" value="parking"> پارکینگ
+            <input type="checkbox" name="options[]" value="parking"> city_tour
         </label><br><br>
 
         <p> روش پرداخت:</p>
